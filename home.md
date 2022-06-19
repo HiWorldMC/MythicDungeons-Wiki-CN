@@ -8,7 +8,7 @@ Mythic Dungeons 可用于创建脚本化的世界与地图,  可使每个玩家�
 主要内容
 -------------------
 
-- **地牢功能:**  
+- **[地牢事件](/地牢/事件):**  
   在地牢内执行各种事件, 对于那些熟悉[Mythic Mobs](https://gitlab.com/SharkGirl_kunjang/MythicMobs-Chinese-Wiki/-/wikis/home)的人来说<br>这就像配置Mythic技能, 意味着地牢也可以生成实体, 发送聊天栏信息, 播放声音, 运行命令, 甚至执行Mythic技能
 
 - **[事件触发器](/地牢/事件触发器):**  
